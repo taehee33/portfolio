@@ -45,7 +45,7 @@
     },
     {
       "title": "순간들에서 수집하는 정보",
-      "body": "순간들은 로그인한 경우에만 쓸 수 있어요. 로그인할 때 Apple 또는 Google이 알려 주는 계정 식별자와 이메일 주소(Apple의 '나의 이메일 가리기'를 고르면 대체 주소)를 받아요. 이용하면서 직접 입력하거나 올린 정보도 보관해요: 사용자명, 표시 이름, 프로필 사진, 소개용 링크(Instagram, 웹사이트), 쓰는 카메라, 올린 사진(공유용으로 줄인 사본과 미리보기), 설명, 공유하기로 고른 촬영 정보(카메라, 노출, 이미지 컨트롤, 촬영 날짜), 공유하기로 고른 촬영 위치(좌표와 지역 이름), 댓글, 좋아요, 팔로우, 저장한 레시피, 만든 레시피 코드(코드와 그 레시피 설정), 레시피 링크에 함께 보내기로 고른 샘플 사진, 신고와 차단, 숨겨진 사진에 대한 이의 제기(남긴 메시지 포함), 알림을 켠 기기의 알림 토큰과 앱 언어, 업로드·공유 기록. 올리는 사진 파일에서는 EXIF 등 메타데이터를 지우고, 촬영 정보와 위치는 사진마다 공유를 고른 것만 저장해요."
+      "body": "순간들은 로그인한 경우에만 쓸 수 있어요. Apple이나 Google로 로그인하면 그곳에서 알려 주는 계정 식별자와 이메일 주소(Apple의 '나의 이메일 가리기'를 고르면 대체 주소)를 받고, 이메일로 가입하면 입력한 이메일 주소와 비밀번호를 받아요. 비밀번호는 원래 값을 알 수 없게 바꾼 값(해시)으로만 저장해요. 이용하면서 직접 입력하거나 올린 정보도 보관해요: 사용자명, 표시 이름, 프로필 사진, 소개용 링크(Instagram, 웹사이트), 쓰는 카메라, 올린 사진(공유용으로 줄인 사본과 미리보기), 설명, 공유하기로 고른 촬영 정보(카메라, 노출, 이미지 컨트롤, 촬영 날짜), 공유하기로 고른 촬영 위치(좌표와 지역 이름), 댓글, 좋아요, 팔로우, 저장한 레시피, 만든 레시피 코드(코드와 그 레시피 설정), 레시피 링크에 함께 보내기로 고른 샘플 사진, 신고와 차단, 숨겨진 사진에 대한 이의 제기(남긴 메시지 포함), 알림을 켠 기기의 알림 토큰과 앱 언어, 업로드·공유 기록. 올리는 사진 파일에서는 EXIF 등 메타데이터를 지우고, 촬영 정보와 위치는 사진마다 공유를 고른 것만 저장해요."
     },
     {
       "title": "이용 목적과 공개 범위",
@@ -53,7 +53,7 @@
     },
     {
       "title": "처리를 맡기는 곳",
-      "body": "순간들의 데이터는 다음 업체의 서비스에 보관하고 처리해요. Supabase Inc.(계정과 게시물 데이터베이스, 서버 위치 대한민국 서울), Cloudflare, Inc.(사진 파일 저장과 전송, 미국 등 Cloudflare 데이터센터), Apple Inc.(로그인 확인과 알림 전송), Google LLC(로그인 확인), Resend, Inc.(운영자에게 보내는 신고·이의 제기 알림 메일, 미국). 사진을 올리거나 볼 때 인터넷으로 전송되며, 탈퇴하거나 지울 때까지 보관돼요. 국외 이전을 원하지 않으면 순간들을 이용하지 않거나 탈퇴할 수 있고, 카메라 기능은 그대로 쓸 수 있어요."
+      "body": "순간들의 데이터는 다음 업체의 서비스에 보관하고 처리해요. Supabase Inc.(계정과 게시물 데이터베이스, 서버 위치 대한민국 서울), Cloudflare, Inc.(사진 파일 저장과 전송, 미국 등 Cloudflare 데이터센터), Apple Inc.(로그인 확인과 알림 전송), Google LLC(로그인 확인, Gmail을 통한 가입 인증·비밀번호 재설정 메일 발송), Resend, Inc.(운영자에게 보내는 신고·이의 제기 알림 메일, 미국). 사진을 올리거나 볼 때 인터넷으로 전송되며, 탈퇴하거나 지울 때까지 보관돼요. 국외 이전을 원하지 않으면 순간들을 이용하지 않거나 탈퇴할 수 있고, 카메라 기능은 그대로 쓸 수 있어요."
     },
     {
       "title": "권한",
@@ -91,7 +91,7 @@
     },
     {
       "title": "순간들 계정",
-      "body": "순간들은 Apple 또는 Google 계정으로 로그인해 쓰며, 만 14세 이상만 가입할 수 있어요. 처음 시작할 때 이 약관과 개인정보 처리방침에 동의해야 해요. 계정은 본인만 써야 하고, 다른 사람을 사칭하는 사용자명이나 프로필은 쓸 수 없어요. 언제든 설정 › 계정에서 탈퇴할 수 있어요."
+      "body": "순간들은 Apple 또는 Google 계정이나 이메일로 로그인해 쓰며, 만 14세 이상만 가입할 수 있어요. 처음 시작할 때 이 약관과 개인정보 처리방침에 동의해야 해요. 계정은 본인만 써야 하고(이메일 계정의 비밀번호를 다른 사람에게 알려 주면 안 돼요), 다른 사람을 사칭하는 사용자명이나 프로필은 쓸 수 없어요. 언제든 설정 › 계정에서 탈퇴할 수 있어요."
     },
     {
       "title": "올리는 콘텐츠",
@@ -157,7 +157,7 @@
       },
       {
         "title": "Information collected in Moments",
-        "body": "Moments is available only when you're signed in. When you sign in, we receive the account identifier and email address provided by Apple or Google (a relay address if you choose Apple's Hide My Email). We also keep what you enter or upload while using it: username, display name, profile photo, profile links (Instagram, website), cameras you use, uploaded photos (reduced copies and previews for sharing), descriptions, the shooting info you chose to share (camera, exposure, image control, capture date), the shooting location you chose to share (coordinates and region name), comments, likes, follows, saved recipes, recipe codes you created (the code and its recipe settings), sample photos you chose to send with a recipe link, reports and blocks, appeals about hidden photos (including any message you leave), the notification token and app language of devices where you turned on notifications, and upload and sharing records. EXIF and other metadata are removed from uploaded photo files, and shooting info and location are stored only for photos where you chose to share them."
+        "body": "Moments is available only when you're signed in. When you sign in with Apple or Google, we receive the account identifier and email address they provide (a relay address if you choose Apple's Hide My Email). When you sign up with email, we receive the email address and password you enter. Passwords are stored only as a hash, so the original can't be read. We also keep what you enter or upload while using it: username, display name, profile photo, profile links (Instagram, website), cameras you use, uploaded photos (reduced copies and previews for sharing), descriptions, the shooting info you chose to share (camera, exposure, image control, capture date), the shooting location you chose to share (coordinates and region name), comments, likes, follows, saved recipes, recipe codes you created (the code and its recipe settings), sample photos you chose to send with a recipe link, reports and blocks, appeals about hidden photos (including any message you leave), the notification token and app language of devices where you turned on notifications, and upload and sharing records. EXIF and other metadata are removed from uploaded photo files, and shooting info and location are stored only for photos where you chose to share them."
       },
       {
         "title": "Purpose and Visibility",
@@ -165,7 +165,7 @@
       },
       {
         "title": "Service Providers",
-        "body": "Moments data is stored and processed with these providers: Supabase Inc. (account and post database, servers in Seoul, South Korea), Cloudflare, Inc. (photo file storage and delivery, Cloudflare data centers in the US and elsewhere), Apple Inc. (sign-in verification and notification delivery), Google LLC (sign-in verification), and Resend, Inc. (report and appeal notification emails to the operator, US). Data is transferred over the internet when you upload or view photos and kept until you delete it or your account. If you don't want data transferred abroad, you can stop using Moments or delete your account and keep using the camera features."
+        "body": "Moments data is stored and processed with these providers: Supabase Inc. (account and post database, servers in Seoul, South Korea), Cloudflare, Inc. (photo file storage and delivery, Cloudflare data centers in the US and elsewhere), Apple Inc. (sign-in verification and notification delivery), Google LLC (sign-in verification, and sending sign-up and password reset code emails through Gmail), and Resend, Inc. (report and appeal notification emails to the operator, US). Data is transferred over the internet when you upload or view photos and kept until you delete it or your account. If you don't want data transferred abroad, you can stop using Moments or delete your account and keep using the camera features."
       },
       {
         "title": "Permissions",
@@ -203,7 +203,7 @@
       },
       {
         "title": "Moments Account",
-        "body": "Moments is used by signing in with an Apple or Google account, and only people 14 or older can sign up. You must agree to these terms and the privacy policy when you start. Accounts are for your use only, and you can't use a username or profile that impersonates someone else. You can delete your account anytime in Settings › Account."
+        "body": "Moments is used by signing in with an Apple or Google account or with email, and only people 14 or older can sign up. You must agree to these terms and the privacy policy when you start. Accounts are for your use only (don't share an email account's password with anyone), and you can't use a username or profile that impersonates someone else. You can delete your account anytime in Settings › Account."
       },
       {
         "title": "Content You Post",
@@ -270,7 +270,7 @@
       },
       {
         "title": "モーメントで収集する情報",
-        "body": "モーメントはサインインしている場合にのみ使えます。サインインの際、AppleまたはGoogleが提供するアカウント識別子とメールアドレス(Appleの「メールを非公開」を選んだ場合は代替アドレス)を受け取ります。利用中にご自身で入力またはアップロードした情報も保管します: ユーザー名、表示名、プロフィール写真、紹介用リンク(Instagram、Webサイト)、使っているカメラ、アップロードした写真(共有用に縮小したコピーとプレビュー)、説明、共有を選んだ撮影情報(カメラ、露出、イメージコントロール、撮影日)、共有を選んだ撮影場所(座標と地域名)、コメント、いいね、フォロー、保存したレシピ、作成したレシピコード(コードとそのレシピ設定)、レシピリンクと一緒に送ることを選んだサンプル写真、報告とブロック、非表示になった写真への異議申し立て(残したメッセージを含む)、通知をオンにしたデバイスの通知トークンとアプリの言語、アップロード・共有の記録。アップロードする写真ファイルからはEXIFなどのメタデータを削除し、撮影情報と位置は写真ごとに共有を選んだものだけを保存します。"
+        "body": "モーメントはサインインしている場合にのみ使えます。AppleまたはGoogleでサインインすると、そこから提供されるアカウント識別子とメールアドレス(Appleの「メールを非公開」を選んだ場合は代替アドレス)を受け取り、メールで登録すると、入力したメールアドレスとパスワードを受け取ります。パスワードは元の値が分からない形(ハッシュ)でのみ保存します。利用中にご自身で入力またはアップロードした情報も保管します: ユーザー名、表示名、プロフィール写真、紹介用リンク(Instagram、Webサイト)、使っているカメラ、アップロードした写真(共有用に縮小したコピーとプレビュー)、説明、共有を選んだ撮影情報(カメラ、露出、イメージコントロール、撮影日)、共有を選んだ撮影場所(座標と地域名)、コメント、いいね、フォロー、保存したレシピ、作成したレシピコード(コードとそのレシピ設定)、レシピリンクと一緒に送ることを選んだサンプル写真、報告とブロック、非表示になった写真への異議申し立て(残したメッセージを含む)、通知をオンにしたデバイスの通知トークンとアプリの言語、アップロード・共有の記録。アップロードする写真ファイルからはEXIFなどのメタデータを削除し、撮影情報と位置は写真ごとに共有を選んだものだけを保存します。"
       },
       {
         "title": "利用目的と公開範囲",
@@ -278,7 +278,7 @@
       },
       {
         "title": "処理の委託先",
-        "body": "モーメントのデータは、次の事業者のサービスで保管・処理します。Supabase Inc.(アカウントと投稿のデータベース、サーバーの所在地は大韓民国ソウル)、Cloudflare, Inc.(写真ファイルの保存と配信、米国などのCloudflareデータセンター)、Apple Inc.(サインインの確認と通知の配信)、Google LLC(サインインの確認)、Resend, Inc.(運営者に送る報告・異議申し立ての通知メール、米国)。写真をアップロードしたり閲覧したりするときにインターネット経由で転送され、退会または削除するまで保管されます。国外への移転を望まない場合は、モーメントを利用しないか退会することができ、カメラ機能はそのまま使えます。"
+        "body": "モーメントのデータは、次の事業者のサービスで保管・処理します。Supabase Inc.(アカウントと投稿のデータベース、サーバーの所在地は大韓民国ソウル)、Cloudflare, Inc.(写真ファイルの保存と配信、米国などのCloudflareデータセンター)、Apple Inc.(サインインの確認と通知の配信)、Google LLC(サインインの確認、Gmailによる登録認証・パスワード再設定メールの送信)、Resend, Inc.(運営者に送る報告・異議申し立ての通知メール、米国)。写真をアップロードしたり閲覧したりするときにインターネット経由で転送され、退会または削除するまで保管されます。国外への移転を望まない場合は、モーメントを利用しないか退会することができ、カメラ機能はそのまま使えます。"
       },
       {
         "title": "許可",
@@ -316,7 +316,7 @@
       },
       {
         "title": "モーメントのアカウント",
-        "body": "モーメントはAppleまたはGoogleのアカウントでサインインして使い、14歳以上の方のみ登録できます。最初に始めるときに、本規約とプライバシーポリシーに同意する必要があります。アカウントはご本人のみが使用し、他人になりすましたユーザー名やプロフィールは使用できません。設定 › アカウントからいつでも退会できます。"
+        "body": "モーメントはAppleまたはGoogleのアカウント、またはメールでサインインして使い、14歳以上の方のみ登録できます。最初に始めるときに、本規約とプライバシーポリシーに同意する必要があります。アカウントはご本人のみが使用し(メールアカウントのパスワードを他人に教えてはいけません)、他人になりすましたユーザー名やプロフィールは使用できません。設定 › アカウントからいつでも退会できます。"
       },
       {
         "title": "投稿するコンテンツ",
