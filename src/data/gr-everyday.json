@@ -3,7 +3,7 @@
   "operator": "GR Everyday 개발자",
   "operatorEn": "GR Everyday Developer",
   "email": "hth33.dev@gmail.com",
-  "effectiveDate": "2026-11-28",
+  "effectiveDate": "2026-11-29",
   "guide": [
     {
       "title": "처음 연결하기",
@@ -61,7 +61,7 @@
     },
     {
       "title": "보관과 삭제",
-      "body": "기기에 보관한 정보는 설정에서 사진 목록이나 받아 둔 동영상을 지우거나 카메라 정보를 지우면 삭제돼요. 앱을 삭제하면 기기에 보관한 정보는 모두 지워져요(iCloud의 촬영 통계 기록은 위처럼 따로 지워요). 사진 앱이나 저장 폴더에 저장한 사진은 사용자가 직접 관리해요. 순간들에 올린 사진과 댓글은 언제든 직접 지울 수 있고, 설정 › 계정 › 탈퇴를 누르면 계정과 프로필, 올린 사진, 댓글, 좋아요, 팔로우, 레시피 코드와 샘플 사진, 신고·차단 기록, 이의 제기가 곧바로 함께 삭제돼요. 업로드를 끝내지 못한 사진은 하루 뒤 자동으로 지워요."
+      "body": "기기에 보관한 정보는 설정에서 사진 목록이나 받아 둔 동영상을 지우거나 카메라 정보를 지우면 삭제돼요. 앱을 삭제하면 기기에 보관한 정보는 모두 지워져요(iCloud의 촬영 통계 기록은 위처럼 따로 지워요). 사진 앱이나 저장 폴더에 저장한 사진은 사용자가 직접 관리해요. 순간들에 올린 사진과 댓글은 언제든 직접 지울 수 있고, 설정 › 계정 › 탈퇴를 누르면 계정과 프로필, 올린 사진, 댓글, 좋아요, 팔로우, 레시피 코드와 샘플 사진, 신고·차단 기록, 이의 제기가 곧바로 함께 삭제돼요. 업로드를 끝내지 못한 사진은 하루 뒤 자동으로 지워요. Apple로 로그인한 계정은 탈퇴할 때 Apple에 이 앱의 로그인 연결 해지(토큰 해지)도 요청해요. 사진 파일은 탈퇴와 함께 지우고, 그때 지우지 못한 파일은 한 시간 안에 자동으로 지워요."
     },
     {
       "title": "이용자의 권리",
@@ -173,7 +173,7 @@
       },
       {
         "title": "Retention and Deletion",
-        "body": "Information stored on your device is deleted when you clear the photo list or downloaded videos, or remove camera info, in Settings. Deleting the app removes everything stored on the device (iCloud shooting stats records are deleted separately as described above). Photos saved to Photos or a save folder are yours to manage. You can delete photos and comments you posted in Moments at any time, and Settings › Account › Delete Account immediately deletes your account, profile, posted photos, comments, likes, follows, recipe codes and sample photos, report and block records, and appeals. Photos whose upload didn't finish are deleted automatically after a day."
+        "body": "Information stored on your device is deleted when you clear the photo list or downloaded videos, or remove camera info, in Settings. Deleting the app removes everything stored on the device (iCloud shooting stats records are deleted separately as described above). Photos saved to Photos or a save folder are yours to manage. You can delete photos and comments you posted in Moments at any time, and Settings › Account › Delete Account immediately deletes your account, profile, posted photos, comments, likes, follows, recipe codes and sample photos, report and block records, and appeals. Photos whose upload didn't finish are deleted automatically after a day. For accounts that sign in with Apple, deleting the account also asks Apple to remove this app’s Sign in with Apple link (token revocation). Photo files are deleted along with the account; any that couldn’t be deleted right then are deleted automatically within an hour."
       },
       {
         "title": "Your Rights",
@@ -286,7 +286,7 @@
       },
       {
         "title": "保管と削除",
-        "body": "デバイスに保管した情報は、設定で写真リストや受信した動画を消去したり、カメラ情報を削除したりすると削除されます。アプリを削除すると、デバイスに保管した情報はすべて消去されます(iCloudの撮影統計の記録は上記のとおり別途削除します)。写真アプリや保存フォルダに保存した写真はユーザーご自身で管理します。モーメントに投稿した写真とコメントはいつでもご自身で削除でき、設定 › アカウント › 退会 を押すと、アカウントとプロフィール、投稿した写真、コメント、いいね、フォロー、レシピコードとサンプル写真、報告・ブロックの記録、異議申し立てがすぐに一緒に削除されます。アップロードが完了しなかった写真は1日後に自動で削除します。"
+        "body": "デバイスに保管した情報は、設定で写真リストや受信した動画を消去したり、カメラ情報を削除したりすると削除されます。アプリを削除すると、デバイスに保管した情報はすべて消去されます(iCloudの撮影統計の記録は上記のとおり別途削除します)。写真アプリや保存フォルダに保存した写真はユーザーご自身で管理します。モーメントに投稿した写真とコメントはいつでもご自身で削除でき、設定 › アカウント › 退会 を押すと、アカウントとプロフィール、投稿した写真、コメント、いいね、フォロー、レシピコードとサンプル写真、報告・ブロックの記録、異議申し立てがすぐに一緒に削除されます。アップロードが完了しなかった写真は1日後に自動で削除します。 Appleでサインインしたアカウントは、退会時にこのアプリとの連携解除(トークンの取り消し)もAppleに依頼します。写真ファイルは退会と同時に削除し、その時に削除できなかったファイルは1時間以内に自動で削除します。"
       },
       {
         "title": "利用者の権利",
