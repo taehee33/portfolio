@@ -45,11 +45,11 @@
     },
     {
       "title": "순간들에서 수집하는 정보",
-      "body": "순간들은 로그인한 경우에만 쓸 수 있어요. Apple이나 Google로 로그인하면 그곳에서 알려 주는 계정 식별자와 이메일 주소(Apple의 '나의 이메일 가리기'를 고르면 대체 주소)를 받고, 이메일로 가입하면 입력한 이메일 주소와 비밀번호를 받아요. 비밀번호는 원래 값을 알 수 없게 바꾼 값(해시)으로만 저장해요. Google로 로그인하면 Google이 함께 알려 주는 이름과 프로필 사진 주소도 로그인 서비스(Supabase)에 저장되지만 앱에서는 쓰지 않아요. 로그인할 때는 계정 보호를 위해 접속한 IP 주소와 기기·브라우저 정보(User-Agent)가 로그인 기록에 남아요. 이용하면서 직접 입력하거나 올린 정보도 보관해요: 사용자명, 표시 이름, 프로필 사진, 소개글, 소개용 링크(Instagram, 웹사이트), 쓰는 카메라, 올린 사진(공유용으로 줄인 사본과 미리보기), 설명, 공유하기로 고른 촬영 정보(카메라, 노출, 이미지 컨트롤, 촬영 날짜), 공유하기로 고른 촬영 위치(좌표와 지역 이름), 댓글, 좋아요, 팔로우, 저장한 레시피, 만든 레시피 코드(코드와 그 레시피 설정), 레시피 링크에 함께 보내기로 고른 샘플 사진, 신고와 차단, 숨겨진 사진에 대한 이의 제기(남긴 메시지 포함), 알림을 켠 기기의 알림 토큰과 앱 언어, 알림 목록의 기록(누가 팔로우·좋아요·댓글·레시피 저장을 했는지, 내 사진과 내가 한 신고의 처리 결과, 읽었는지 여부), 업로드·공유 기록. 올리는 사진 파일에서는 EXIF 등 메타데이터를 지우고, 촬영 정보와 위치는 사진마다 공유를 고른 것만 저장해요."
+      "body": "순간들은 로그인한 경우에만 쓸 수 있어요. Apple이나 Google로 로그인하면 그곳에서 알려 주는 계정 식별자와 이메일 주소(Apple의 '나의 이메일 가리기'를 고르면 대체 주소)를 받고, 이메일로 가입하면 입력한 이메일 주소와 비밀번호를 받아요. 비밀번호는 원래 값을 알 수 없게 바꾼 값(해시)으로만 저장해요. Google로 로그인하면 Google이 함께 알려 주는 이름과 프로필 사진 주소도 로그인 서비스(Supabase)에 저장되지만 앱에서는 쓰지 않아요. 로그인할 때는 계정 보호를 위해 접속한 IP 주소와 기기·브라우저 정보(User-Agent)가 로그인 기록에 남아요. 이용하면서 직접 입력하거나 올린 정보도 보관해요: 사용자명, 표시 이름, 프로필 사진, 소개글, 소개용 링크(Instagram, 웹사이트), 쓰는 카메라, 올린 사진(공유용으로 줄인 사본과 미리보기), 설명, 공유하기로 고른 촬영 정보(카메라, 노출, 이미지 컨트롤, 촬영 날짜), 댓글, 좋아요, 팔로우, 저장한 레시피, 만든 레시피 코드(코드와 그 레시피 설정), 레시피 링크에 함께 보내기로 고른 샘플 사진, 신고와 차단, 숨겨진 사진에 대한 이의 제기(남긴 메시지 포함), 알림을 켠 기기의 알림 토큰과 앱 언어, 알림 목록의 기록(누가 팔로우·좋아요·댓글·레시피 저장을 했는지, 내 사진과 내가 한 신고의 처리 결과, 읽었는지 여부), 업로드·공유 기록. 올리는 사진 파일에서는 EXIF 등 메타데이터를 지우고, 촬영 정보는 사진마다 공유를 고른 것만 저장해요. 위치는 어떤 형태로도 받거나 저장하지 않아요(기기의 현재 위치, 사진 파일의 GPS, 장소 이름 모두)."
     },
     {
       "title": "이용 목적과 공개 범위",
-      "body": "계정 확인, 사진 게시와 공유, 댓글·좋아요·팔로우 같은 기능 제공, 업로드 한도 적용, 신고와 이의 제기 처리, 이용 제한, 알림 보내기와 알림 목록 보여 주기 등 서비스 운영에만 써요. 누가 신고했는지는 신고된 사람에게 알리지 않아요. 사용자명, 표시 이름, 프로필, 순간들에 공유한 사진과 설명·촬영 정보·위치, 댓글은 다른 사용자에게 보여요. 레시피 코드를 만들면 그 코드를 아는 사람은 누구나 레시피 설정을 볼 수 있어요. 레시피 링크나 코드에 샘플 사진을 함께 보내면, 받은 사람은 누구나 그 사진을 볼 수 있어요. 이메일 주소는 다른 사용자에게 보이지 않아요. 광고, 분석, 추적 도구를 쓰지 않고, 개인정보를 팔거나 광고에 쓰지 않아요."
+      "body": "계정 확인, 사진 게시와 공유, 댓글·좋아요·팔로우 같은 기능 제공, 업로드 한도 적용, 신고와 이의 제기 처리, 이용 제한, 알림 보내기와 알림 목록 보여 주기 등 서비스 운영에만 써요. 누가 신고했는지는 신고된 사람에게 알리지 않아요. 사용자명, 표시 이름, 프로필, 순간들에 공유한 사진과 설명·촬영 정보, 댓글은 다른 사용자에게 보여요. 레시피 코드를 만들면 그 코드를 아는 사람은 누구나 레시피 설정을 볼 수 있어요. 레시피 링크나 코드에 샘플 사진을 함께 보내면, 받은 사람은 누구나 그 사진을 볼 수 있어요. 이메일 주소는 다른 사용자에게 보이지 않아요. 광고, 분석, 추적 도구를 쓰지 않고, 개인정보를 팔거나 광고에 쓰지 않아요."
     },
     {
       "title": "처리를 맡기는 곳",
@@ -57,7 +57,7 @@
     },
     {
       "title": "권한",
-      "body": "Bluetooth는 카메라 등록과 Wi-Fi 켜기에, 로컬 네트워크와 Wi-Fi 연결은 카메라와 통신하는 데, 사진 접근은 고른 사진을 사진 앱에 저장하는 데 써요. 순간들 › 피드의 '내 주변'을 누르면 지금 위치로 지도를 옮기고 주변 사진을 찾는 데만 쓰며 위치를 저장하지 않아요. Mac에서는 연결할 Wi-Fi 이름을 확인하기 위해 위치 권한을 요청할 수 있으며, 위치는 저장하지 않아요."
+      "body": "Bluetooth는 카메라 등록과 Wi-Fi 켜기에, 로컬 네트워크와 Wi-Fi 연결은 카메라와 통신하는 데, 사진 접근은 고른 사진을 사진 앱에 저장하는 데 써요. iPhone·iPad에서는 위치 권한을 요청하지 않고, 기기의 현재 위치를 읽거나 보내지 않아요. Mac에서는 연결할 Wi-Fi 이름을 확인하기 위해 위치 권한을 요청할 수 있으며, 위치는 저장하지 않아요."
     },
     {
       "title": "보관과 삭제",
@@ -157,11 +157,11 @@
       },
       {
         "title": "Information collected in Moments",
-        "body": "Moments is available only when you're signed in. When you sign in with Apple or Google, we receive the account identifier and email address they provide (a relay address if you choose Apple's Hide My Email). When you sign up with email, we receive the email address and password you enter. Passwords are stored only as a hash, so the original can't be read. If you sign in with Google, the name and profile photo address Google provides are also stored by the sign-in service (Supabase), but the app doesn't use them. When you sign in, the IP address and device or browser information (user agent) are kept in sign-in records to protect your account. We also keep what you enter or upload while using it: username, display name, profile photo, bio, profile links (Instagram, website), cameras you use, uploaded photos (reduced copies and previews for sharing), descriptions, the shooting info you chose to share (camera, exposure, image control, capture date), the shooting location you chose to share (coordinates and region name), comments, likes, follows, saved recipes, recipe codes you created (the code and its recipe settings), sample photos you chose to send with a recipe link, reports and blocks, appeals about hidden photos (including any message you leave), the notification token and app language of devices where you turned on notifications, notification list records (who followed you, liked, commented or saved a recipe, the outcome for your photos and for reports you filed, and whether you've read them), and upload and sharing records. EXIF and other metadata are removed from uploaded photo files, and shooting info and location are stored only for photos where you chose to share them."
+        "body": "Moments is available only when you're signed in. When you sign in with Apple or Google, we receive the account identifier and email address they provide (a relay address if you choose Apple's Hide My Email). When you sign up with email, we receive the email address and password you enter. Passwords are stored only as a hash, so the original can't be read. If you sign in with Google, the name and profile photo address Google provides are also stored by the sign-in service (Supabase), but the app doesn't use them. When you sign in, the IP address and device or browser information (user agent) are kept in sign-in records to protect your account. We also keep what you enter or upload while using it: username, display name, profile photo, bio, profile links (Instagram, website), cameras you use, uploaded photos (reduced copies and previews for sharing), descriptions, the shooting info you chose to share (camera, exposure, image control, capture date), comments, likes, follows, saved recipes, recipe codes you created (the code and its recipe settings), sample photos you chose to send with a recipe link, reports and blocks, appeals about hidden photos (including any message you leave), the notification token and app language of devices where you turned on notifications, notification list records (who followed you, liked, commented or saved a recipe, the outcome for your photos and for reports you filed, and whether you've read them), and upload and sharing records. EXIF and other metadata are removed from uploaded photo files, and shooting info is stored only for photos where you chose to share it. No location of any kind is received or stored (not your device's current location, not the GPS in photo files, not place names)."
       },
       {
         "title": "Purpose and Visibility",
-        "body": "Used only to run the service: verifying accounts, posting and sharing photos, providing features like comments, likes, and follows, applying upload limits, handling reports and appeals, restricting use, and sending notifications and showing the notification list. We never tell anyone who reported them. Your username, display name, profile, photos shared in Moments with their descriptions, shooting info, and location, and your comments are visible to other users. If you create a recipe code, anyone who knows the code can see its recipe settings. If you send a sample photo with a recipe link or code, anyone who receives it can see that photo. Your email address isn't shown to other users. We don't use advertising, analytics, or tracking tools, and we don't sell personal information or use it for ads."
+        "body": "Used only to run the service: verifying accounts, posting and sharing photos, providing features like comments, likes, and follows, applying upload limits, handling reports and appeals, restricting use, and sending notifications and showing the notification list. We never tell anyone who reported them. Your username, display name, profile, photos shared in Moments with their descriptions and shooting info, and your comments are visible to other users. If you create a recipe code, anyone who knows the code can see its recipe settings. If you send a sample photo with a recipe link or code, anyone who receives it can see that photo. Your email address isn't shown to other users. We don't use advertising, analytics, or tracking tools, and we don't sell personal information or use it for ads."
       },
       {
         "title": "Service Providers",
@@ -169,7 +169,7 @@
       },
       {
         "title": "Permissions",
-        "body": "Bluetooth is used to register the camera and turn on its Wi-Fi; Local Network and Wi-Fi to communicate with the camera; and photo access to save the photos you pick to Photos. When you tap 'Near Me' in Moments › Feed, your current location is used only to move the map and find nearby photos, and it isn't stored. On Mac, the app may ask for location permission to read the name of the Wi-Fi network to join; the location isn't stored."
+        "body": "Bluetooth is used to register the camera and turn on its Wi-Fi; Local Network and Wi-Fi to communicate with the camera; and photo access to save the photos you pick to Photos. On iPhone and iPad, the app doesn't ask for location permission and never reads or sends your device's current location. On Mac, the app may ask for location permission to read the name of the Wi-Fi network to join; the location isn't stored."
       },
       {
         "title": "Retention and Deletion",
@@ -270,11 +270,11 @@
       },
       {
         "title": "モーメントで収集する情報",
-        "body": "モーメントはサインインしている場合にのみ使えます。AppleまたはGoogleでサインインすると、そこから提供されるアカウント識別子とメールアドレス(Appleの「メールを非公開」を選んだ場合は代替アドレス)を受け取り、メールで登録すると、入力したメールアドレスとパスワードを受け取ります。パスワードは元の値が分からない形(ハッシュ)でのみ保存します。Googleでサインインした場合、Googleから一緒に提供される名前とプロフィール写真のアドレスもサインインサービス(Supabase)に保存されますが、アプリでは使いません。サインイン時には、アカウント保護のため接続したIPアドレスとデバイス・ブラウザの情報(User-Agent)がサインイン記録に残ります。利用中にご自身で入力またはアップロードした情報も保管します: ユーザー名、表示名、プロフィール写真、自己紹介、紹介用リンク(Instagram、Webサイト)、使っているカメラ、アップロードした写真(共有用に縮小したコピーとプレビュー)、説明、共有を選んだ撮影情報(カメラ、露出、イメージコントロール、撮影日)、共有を選んだ撮影場所(座標と地域名)、コメント、いいね、フォロー、保存したレシピ、作成したレシピコード(コードとそのレシピ設定)、レシピリンクと一緒に送ることを選んだサンプル写真、報告とブロック、非表示になった写真への異議申し立て(残したメッセージを含む)、通知をオンにしたデバイスの通知トークンとアプリの言語、通知一覧の記録(誰がフォロー・いいね・コメント・レシピの保存をしたか、自分の写真と自分がした報告の処理結果、既読かどうか)、アップロード・共有の記録。アップロードする写真ファイルからはEXIFなどのメタデータを削除し、撮影情報と位置は写真ごとに共有を選んだものだけを保存します。"
+        "body": "モーメントはサインインしている場合にのみ使えます。AppleまたはGoogleでサインインすると、そこから提供されるアカウント識別子とメールアドレス(Appleの「メールを非公開」を選んだ場合は代替アドレス)を受け取り、メールで登録すると、入力したメールアドレスとパスワードを受け取ります。パスワードは元の値が分からない形(ハッシュ)でのみ保存します。Googleでサインインした場合、Googleから一緒に提供される名前とプロフィール写真のアドレスもサインインサービス(Supabase)に保存されますが、アプリでは使いません。サインイン時には、アカウント保護のため接続したIPアドレスとデバイス・ブラウザの情報(User-Agent)がサインイン記録に残ります。利用中にご自身で入力またはアップロードした情報も保管します: ユーザー名、表示名、プロフィール写真、自己紹介、紹介用リンク(Instagram、Webサイト)、使っているカメラ、アップロードした写真(共有用に縮小したコピーとプレビュー)、説明、共有を選んだ撮影情報(カメラ、露出、イメージコントロール、撮影日)、コメント、いいね、フォロー、保存したレシピ、作成したレシピコード(コードとそのレシピ設定)、レシピリンクと一緒に送ることを選んだサンプル写真、報告とブロック、非表示になった写真への異議申し立て(残したメッセージを含む)、通知をオンにしたデバイスの通知トークンとアプリの言語、通知一覧の記録(誰がフォロー・いいね・コメント・レシピの保存をしたか、自分の写真と自分がした報告の処理結果、既読かどうか)、アップロード・共有の記録。アップロードする写真ファイルからはEXIFなどのメタデータを削除し、撮影情報は写真ごとに共有を選んだものだけを保存します。位置情報はどのような形でも受け取ったり保存したりしません(デバイスの現在地、写真ファイルのGPS、場所の名前のいずれも)。"
       },
       {
         "title": "利用目的と公開範囲",
-        "body": "アカウントの確認、写真の投稿と共有、コメント・いいね・フォローなどの機能の提供、アップロード上限の適用、報告と異議申し立ての処理、利用制限、通知の送信と通知一覧の表示など、サービスの運営にのみ使います。誰が報告したかは、報告された人に知らせません。ユーザー名、表示名、プロフィール、モーメントに共有した写真とその説明・撮影情報・位置、コメントはほかのユーザーに表示されます。レシピコードを作成すると、そのコードを知っている人は誰でもレシピの設定を見られます。レシピのリンクやコードにサンプル写真を付けて送ると、受け取った人は誰でもその写真を見られます。メールアドレスはほかのユーザーには表示されません。広告、分析、トラッキングのツールは使わず、個人情報を販売したり広告に使ったりしません。"
+        "body": "アカウントの確認、写真の投稿と共有、コメント・いいね・フォローなどの機能の提供、アップロード上限の適用、報告と異議申し立ての処理、利用制限、通知の送信と通知一覧の表示など、サービスの運営にのみ使います。誰が報告したかは、報告された人に知らせません。ユーザー名、表示名、プロフィール、モーメントに共有した写真とその説明・撮影情報、コメントはほかのユーザーに表示されます。レシピコードを作成すると、そのコードを知っている人は誰でもレシピの設定を見られます。レシピのリンクやコードにサンプル写真を付けて送ると、受け取った人は誰でもその写真を見られます。メールアドレスはほかのユーザーには表示されません。広告、分析、トラッキングのツールは使わず、個人情報を販売したり広告に使ったりしません。"
       },
       {
         "title": "処理の委託先",
@@ -282,7 +282,7 @@
       },
       {
         "title": "許可",
-        "body": "Bluetoothはカメラの登録とWi-Fiのオンに、ローカルネットワークとWi-Fi接続はカメラとの通信に、写真へのアクセスは選んだ写真を写真アプリに保存するために使います。モーメント › フィードの「周辺」を押すと、現在地は地図を移動して周辺の写真を探すためだけに使い、位置情報は保存しません。Macでは接続するWi-Fiの名前を確認するために位置情報の許可を求めることがありますが、位置情報は保存しません。"
+        "body": "Bluetoothはカメラの登録とWi-Fiのオンに、ローカルネットワークとWi-Fi接続はカメラとの通信に、写真へのアクセスは選んだ写真を写真アプリに保存するために使います。iPhone・iPadでは位置情報の許可を求めず、デバイスの現在地を読み取ったり送信したりしません。Macでは接続するWi-Fiの名前を確認するために位置情報の許可を求めることがありますが、位置情報は保存しません。"
       },
       {
         "title": "保管と削除",
