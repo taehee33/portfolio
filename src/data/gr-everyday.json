@@ -3,7 +3,7 @@
   "operator": "GR Everyday 개발자",
   "operatorEn": "GR Everyday Developer",
   "email": "hth33.dev@gmail.com",
-  "effectiveDate": "2026-11-29",
+  "effectiveDate": "2026-12-01",
   "guide": [
     {
       "title": "처음 연결하기",
@@ -95,7 +95,7 @@
     },
     {
       "title": "올리는 콘텐츠",
-      "body": "직접 찍었거나 올릴 권리가 있는 사진만 올려 주세요. 올린 사진과 설명, 댓글의 권리는 올린 사람에게 있어요. 다만 순간들에서 다른 사용자에게 보여 주고 서비스를 운영하는 데 필요한 범위(크기 조정, 미리보기 생성, 표시, 전송)에서 운영자가 무료로 쓸 수 있도록 허락하는 것으로 봐요. 이 허락은 사진이나 계정을 지우면 끝나요."
+      "body": "직접 찍었거나 올릴 권리가 있는 사진만 올려 주세요. 올린 사진과 설명, 댓글의 권리는 올린 사람에게 있어요. 다만 순간들에서 다른 사용자에게 보여 주고 서비스를 운영하는 데 필요한 범위(크기 조정, 미리보기 생성, 표시, 전송)에서 운영자가 무료로 쓸 수 있도록 허락하는 것으로 봐요. 이 허락은 사진이나 계정을 지우면 끝나요. 순간들에 공유한 사진이 그달의 당선작으로 선정되면, 운영자가 그 사진을 앱 아이콘(앱 설정에서 고를 수 있는 아이콘)과 당선작 소개(앱 안, App Store 페이지, 지원 페이지)에 무료로 쓰고, 아이콘 모양에 맞게 자르거나 크기를 바꾸는 것도 허락하는 것으로 봐요. 이때 사용자명을 함께 보여 줄 수 있어요. 당선작 아이콘은 앱 업데이트에 담겨 나가므로, 사진이나 계정을 지우거나 그만 써 달라고 요청하면 다음 업데이트에서 빼요. 이미 설치된 이전 버전의 앱에서는 바로 지울 수 없어요. 당선작이 아이콘으로 쓰이길 원하지 않으면 언제든 운영자에게 알려 주세요."
     },
     {
       "title": "허용하지 않는 콘텐츠와 행동",
@@ -207,7 +207,7 @@
       },
       {
         "title": "Content You Post",
-        "body": "Post only photos you took or have the right to post. Rights to the photos, descriptions, and comments you post remain with you. However, you grant the operator a free license to use them to the extent needed to show them to other users and run the service in Moments (resizing, creating previews, displaying, delivering). This license ends when you delete the photo or your account."
+        "body": "Post only photos you took or have the right to post. Rights to the photos, descriptions, and comments you post remain with you. However, you grant the operator a free license to use them to the extent needed to show them to other users and run the service in Moments (resizing, creating previews, displaying, delivering). This license ends when you delete the photo or your account. If a photo you shared in Moments is chosen as that month's winner, you also grant the operator a free license to use it as an app icon (one of the icons you can pick in the app's settings) and to present the winner (in the app, on the App Store page and on the support pages), including cropping or resizing it to fit the icon shape. Your username may be shown with it. Because winner icons ship inside app updates, if you delete the photo or your account, or ask us to stop using it, we remove it in the next update; it can't be removed right away from earlier versions already installed. If you don't want your winning photo used as an icon, let the operator know at any time."
       },
       {
         "title": "Prohibited Content and Conduct",
@@ -320,7 +320,7 @@
       },
       {
         "title": "投稿するコンテンツ",
-        "body": "自分で撮った写真か、投稿する権利のある写真だけを投稿してください。投稿した写真と説明、コメントの権利は投稿した人にあります。ただし、モーメントでほかのユーザーに表示しサービスを運営するために必要な範囲(サイズ調整、プレビューの作成、表示、配信)で、運営者が無償で使用することを許諾したものとみなします。この許諾は、写真やアカウントを削除すると終了します。"
+        "body": "自分で撮った写真か、投稿する権利のある写真だけを投稿してください。投稿した写真と説明、コメントの権利は投稿した人にあります。ただし、モーメントでほかのユーザーに表示しサービスを運営するために必要な範囲(サイズ調整、プレビューの作成、表示、配信)で、運営者が無償で使用することを許諾したものとみなします。この許諾は、写真やアカウントを削除すると終了します。モーメントにシェアした写真がその月の入選作に選ばれた場合、運営者がその写真をアプリアイコン(アプリの設定で選べるアイコン)と入選作の紹介(アプリ内、App Storeページ、サポートページ)に無償で使用し、アイコンの形に合わせて切り抜いたりサイズを変えたりすることも許諾したものとみなします。その際、ユーザー名を併せて表示することがあります。入選作アイコンはアプリのアップデートに含めて配信するため、写真やアカウントを削除したり使用の中止を求めたりした場合は、次のアップデートで取り除きます。すでにインストールされている以前のバージョンのアプリからはすぐに削除できません。入選作をアイコンとして使ってほしくない場合は、いつでも運営者にお知らせください。"
       },
       {
         "title": "禁止するコンテンツと行為",
