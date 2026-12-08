@@ -5,6 +5,7 @@ stack: ["TypeScript", "TSX", "Claude Code mod API"]
 order: 7
 github: "https://github.com/taehee33/claude-usage-bar"
 status: "GitHub 공개"
+cover: "/projects/claude-usage-bar.jpg"
 ---
 
 ## 문제

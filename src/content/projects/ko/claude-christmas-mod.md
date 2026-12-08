@@ -5,6 +5,7 @@ stack: ["TypeScript", "TSX", "SVG", "Claude Code mod API"]
 order: 6
 github: "https://github.com/taehee33/claude-christmas-mod"
 status: "GitHub 공개"
+cover: "/projects/claude-christmas-mod.jpg"
 ---
 
 ## 문제
