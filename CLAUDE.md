@@ -72,7 +72,7 @@
 ### 다음에 할 작업
 - [x] 로컬 Node를 26.15.0으로 올림(2026-12-15). 같은 Mac의 합주어플은 `engines`가 `<23`이고 `engine-strict=true`라서, Node 26에 맞추기 전까지 `npm install`이 막힙니다.
 - [x] `package.json`의 `engines.node`를 `>=22.23.4`로 맞춤
-- [ ] Vercel 프로젝트 설정의 Node.js 버전이 22.23.4 이상인지 확인
+- [x] Vercel 빌드 Node 버전이 22.23.4 이상인지 확인 (2026-12-15 배포 성공으로 확인)
 - [x] 영어판 누락: `src/content/projects/en/nuxbt-fork.md` (2026-12-15 작성)
 - [ ] (이전할 때) `vercel.json`의 헤더·리디렉션은 Vercel 전용 설정입니다. Cloudflare Pages로 가면 `_headers`/`_redirects`로 옮기고, GitHub Pages는 커스텀 헤더·서버 리디렉션을 지원하지 않으므로 AASA 헤더와 301 처리 방법을 따로 정해야 합니다.
 - [ ] `site.config.ts`의 구글·네이버 소유권 확인 코드가 비어 있음(필요하면 채우기)
