@@ -23,7 +23,7 @@ const jsonLd = {
   programmingLanguage: d.stack,
   inLanguage: lang,
 };
-const links = [[s.demo, d.demo], [s.store, d.store], [s.download, d.download], [s.github, d.github]]
+const links = [[s.demo, d.demo], [d.whale ? s.chrome : s.store, d.store], [s.whale, d.whale], [s.download, d.download], [s.github, d.github], [s.blog, d.blog]]
   .filter(([, url]) => url) as [string, string][];
 ---
 <Base lang={lang} title={d.title} description={d.summary} image={d.cover} alternates={alternates} type="article">

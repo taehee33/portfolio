@@ -5,6 +5,7 @@ stack: ["Python", "Bluetooth (BlueZ)", "VirtualBox", "Vagrant", "GitHub Actions"
 order: 5
 github: "https://github.com/taehee33/nuxbt_plus_hhh"
 status: "오픈소스 포크"
+blog: "https://blog.naver.com/test_todo_1/224225900154"
 ---
 
 원본: [hannahbee91/nuxbt](https://github.com/hannahbee91/nuxbt). 아래는 제가 추가한 부분이에요.

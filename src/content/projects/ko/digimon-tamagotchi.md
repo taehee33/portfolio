@@ -6,6 +6,7 @@ order: 1
 github: "https://github.com/taehee33/d2_tama_refact"
 status: "v0.6.0 운영 중"
 thirdPartyIP: true
+blog: "https://blog.naver.com/test_todo_1/224253775702"
 ---
 
 ## 문제

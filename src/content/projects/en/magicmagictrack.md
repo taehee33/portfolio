@@ -6,6 +6,7 @@ order: 1
 github: "https://github.com/taehee33/magictrack202603"
 download: "https://github.com/taehee33/magictrack202603/releases/latest"
 status: "v1.4.1 on GitHub Releases"
+blog: "https://blog.naver.com/test_todo_1/224225645915"
 ---
 
 ## Problem

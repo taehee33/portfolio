@@ -4,11 +4,13 @@ export const SITE = {
   url: 'https://hth33-dev.vercel.app',
   author: '태희',
   github: 'https://github.com/taehee33',
+  blog: 'https://blog.naver.com/test_todo_1',
   // 비워 두면 해당 버튼이 숨겨져요.
   support: {
     toss: '', // 예: https://toss.me/아이디
     kakaopay: '', // 예: https://qr.kakaopay.com/...
     buyMeACoffee: '', // 예: https://buymeacoffee.com/아이디
+    kofi: 'https://ko-fi.com/hth3381',
   },
   verification: {
     google: '', // Search Console HTML 태그의 content 값

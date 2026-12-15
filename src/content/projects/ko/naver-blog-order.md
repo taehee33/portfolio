@@ -1,11 +1,13 @@
 ---
 title: "네이버 블로그·카페 사진 순서 유지 + AI 회전"
-summary: "네이버 블로그·카페에 사진을 여러 장 올릴 때 원하는 순서대로 넣고, 누워 있는 사진은 AI로 찾아 돌려 주는 크롬 확장."
+summary: "네이버 블로그·카페에 사진을 여러 장 올릴 때 원하는 순서대로 넣고, 누워 있는 사진은 AI로 찾아 돌려 주는 크롬·웨일 확장."
 stack: ["Chrome Extension MV3", "onnxruntime-web (WASM)", "Offscreen Document", "Cache Storage", "Playwright", "GitHub Pages"]
 order: 2
 github: "https://github.com/taehee33/naver-blog-order"
 store: "https://chromewebstore.google.com/detail/plppacomhopmompmahdianidmdocbcfl"
-status: "크롬 웹스토어 v1.4.0"
+status: "크롬·웨일 스토어 v1.4.0"
+whale: "https://store.whale.naver.com/detail/nkohmknkioggffnigejdmlgjefhfndae"
+blog: "https://blog.naver.com/test_todo_1/224476897567"
 ---
 
 ## 문제
