@@ -7,8 +7,8 @@
 
 - 개인 프로젝트를 소개하는 포트폴리오 사이트이며, **Astro 정적 사이트**로 만듭니다.
 - 저장소: `taehee33/portfolio` (GitHub 계정 `taehee33`)
-- 배포: **Vercel (Hobby 플랜)**, https://hth33-dev.vercel.app
-  - GitHub와 연동되어 있어 push하면 Vercel이 배포합니다. 어느 브랜치가 프로덕션인지는 확인이 필요합니다.
+- 배포: **Vercel (Hobby 플랜)**, https://hth33-dev.vercel.app → **Cloudflare Pages(https://hth33-dev.pages.dev)로 이전 중**(아래 "Cloudflare 이전").
+  - GitHub와 연동되어 있어 `main`에 push하면 배포됩니다. 이전 기간에는 Vercel과 Cloudflare가 함께 배포합니다.
 - 커밋 작성자 메일: `hth33.dev@gmail.com`
 
 ## 목표
@@ -28,6 +28,30 @@
 - **나중에 옮길 가능성:** Vercel Hobby 플랜은 비상업 용도로만 쓸 수 있습니다. GR Everyday는 지금 무료 앱이지만, 상업화하면 **GitHub Pages나 Cloudflare로 옮길** 계획입니다.
   - 그러니 **순수 정적 출력(`output: 'static'`)을 유지**합니다.
   - Vercel 전용 기능(어댑터, 서버리스/Edge 함수, Vercel 전용 Analytics나 이미지 최적화 등)은 쓰지 않습니다. 꼭 필요하면 먼저 사용자에게 물어봅니다.
+
+## Cloudflare 이전 (2026-12-15 결정)
+
+- 이유: Vercel Hobby는 비상업용만 허용. 유료화 전에 옮김. GitHub Pages는 헤더·서버 리디렉션이 안 되고 상업적 사용이 애매해서 제외.
+- 새 주소: **`hth33-dev.pages.dev`** (무료 기본 주소, 개인 도메인은 쓰지 않음).
+- **병렬 운영:** 같은 저장소를 Vercel과 Cloudflare가 함께 배포합니다. GR 앱 업데이트가 퍼질 때까지 Vercel을 유지하고, 유료화 전에는 Vercel을 끕니다.
+- 설정 파일은 짝으로 함께 고칩니다: `vercel.json` ↔ `public/_redirects`·`public/_headers`. Cloudflare 빌드 Node 버전은 `.node-version`.
+- 이전 기간에는 `site.config.ts`의 `url`(canonical·sitemap·hreflang)을 Vercel 주소로 둡니다. 전환할 때 한 번에 바꿉니다.
+
+**Vercel 주소를 쓰는 곳 (전환 때 고칠 것)**
+- GR 앱(`../GR`): `Sources/Shared/RecipeLink.swift`(링크 생성·**한 호스트만 인식**), `App/GRMac.entitlements`·`iOSApp/GRiOS.entitlements`(`applinks:`), App Store Connect 지원·처리방침 URL(ko/en/ja), 문서(`APPSTORE.md`, `PLAN-recipe.md`, `docs/app-privacy-label.md`, `docs/launch-progress.md`, `scripts/legal-pages.py`, 마이그레이션 주석)
+- Service Dashboard(`../Service Dashboard`): `services.json`, `site/status.json`
+- GitHub 저장소 홈페이지 링크: `portfolio`, `claude-usage-bar`, `claude-christmas-mod`
+- 이 저장소: `src/site.config.ts`, `gr-everyday/c`·`r` 페이지 주석
+- 직접 확인 필요: 네이버 블로그 글, 크롬·웨일 스토어 설명, Ko-fi
+- 고칠 필요 없음: Supabase(출처 제한 없음), `moment-img` 워커(CORS `*`), 로그인 리디렉트(앱 스킴만 씀)
+
+**순서**
+- [x] 1. Cloudflare용 파일 추가(`_redirects`, `_headers`, `.node-version`), `src/pages/404.astro`(없으면 Cloudflare가 없는 주소에 첫 화면을 200으로 보여 줌)
+- [x] 2. Cloudflare Pages 프로젝트 `hth33-dev`를 이 저장소에 연결(2026-12-15. 빌드 `npm run build`, 출력 `dist`, 환경 변수 `NODE_VERSION=26.15.0`, GitHub 앱 권한은 `portfolio` 저장소만)
+- [ ] 3. 새 주소 점검: 전체 페이지, 리디렉션, AASA `Content-Type`
+- [ ] 4. GR 앱: 두 호스트 모두 인식, 새 링크는 새 주소로, `applinks:`에 새 주소 추가(옛 주소 유지), App Store URL 변경
+- [ ] 5. 전환: `site.config.ts` url, Service Dashboard, GitHub 홈페이지 링크, 블로그 등 → 검색 등록(구글·네이버)
+- [ ] 6. Vercel은 옛 주소 리디렉트 용도로만 남겼다가 유료화 전에 끄기
 
 ## 작업 규칙
 
@@ -63,16 +87,18 @@
 - `src/site.config.ts` — 사이트 주소, 블로그, 후원 링크, 검색엔진 확인 코드
 - `public/.well-known/apple-app-site-association` — iOS Universal Link(앱과 연결됨, 함부로 바꾸지 않음)
 - `vercel.json` — AASA의 `Content-Type` 헤더와 옛 GR 경로(`/gr-everyday/privacy`, `/en/gr-everyday/...` 등)의 301 리디렉션
+- `public/_redirects`, `public/_headers` — 위와 같은 규칙의 Cloudflare Pages판(Vercel에서는 그냥 정적 파일로 무시됨)
+- `.node-version` — Cloudflare 빌드용 Node 버전
 
 **URL을 바꾸면 안 되는 경로:** `/gr-everyday/` 아래 전부(`c/`, `r/`, 언어별 privacy·terms 포함), `vercel.json`의 리디렉션 원본 경로, `/.well-known/apple-app-site-association`.
 
 ### 프로덕션 브랜치
-- **`main`** (README 기준 main에 push하면 Vercel이 자동 배포). 원격 브랜치도 `main` 하나뿐입니다.
+- **`main`** (main에 push하면 Vercel·Cloudflare가 자동 배포). 원격 브랜치도 `main` 하나뿐입니다.
 
 ### 다음에 할 작업
 - [x] 로컬 Node를 26.15.0으로 올림(2026-12-15). 같은 Mac의 합주어플은 `engines`가 `<23`이고 `engine-strict=true`라서, Node 26에 맞추기 전까지 `npm install`이 막힙니다.
 - [x] `package.json`의 `engines.node`를 `>=22.23.4`로 맞춤
 - [x] Vercel 빌드 Node 버전이 22.23.4 이상인지 확인 (2026-12-15 배포 성공으로 확인)
 - [x] 영어판 누락: `src/content/projects/en/nuxbt-fork.md` (2026-12-15 작성)
-- [ ] (이전할 때) `vercel.json`의 헤더·리디렉션은 Vercel 전용 설정입니다. Cloudflare Pages로 가면 `_headers`/`_redirects`로 옮기고, GitHub Pages는 커스텀 헤더·서버 리디렉션을 지원하지 않으므로 AASA 헤더와 301 처리 방법을 따로 정해야 합니다.
-- [ ] `site.config.ts`의 구글·네이버 소유권 확인 코드가 비어 있음(필요하면 채우기)
+- [ ] Cloudflare 이전 (위 "Cloudflare 이전"의 순서 참고)
+- [ ] 구글·네이버 검색 등록: Cloudflare로 전환한 뒤 새 주소로(`site.config.ts`의 확인 코드)

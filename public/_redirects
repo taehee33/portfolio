@@ -1,0 +1,11 @@
+# Cloudflare Pages: vercel.json의 redirects와 같은 규칙. 둘을 함께 고칩니다.
+/gr-everyday/privacy /gr-everyday/ko/privacy/ 301
+/gr-everyday/privacy/ /gr-everyday/ko/privacy/ 301
+/gr-everyday/terms /gr-everyday/ko/terms/ 301
+/gr-everyday/terms/ /gr-everyday/ko/terms/ 301
+/en/gr-everyday/ /gr-everyday/en/ 301
+/en/gr-everyday /gr-everyday/en/ 301
+/en/gr-everyday/privacy/ /gr-everyday/en/privacy/ 301
+/en/gr-everyday/privacy /gr-everyday/en/privacy/ 301
+/en/gr-everyday/terms/ /gr-everyday/en/terms/ 301
+/en/gr-everyday/terms /gr-everyday/en/terms/ 301
