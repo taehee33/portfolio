@@ -13,52 +13,57 @@
   "redirects": [
     {
       "source": "/gr-everyday/privacy",
-      "destination": "/gr-everyday/ko/privacy/",
+      "destination": "https://hth33-dev.pages.dev/gr-everyday/ko/privacy/",
       "permanent": true
     },
     {
       "source": "/gr-everyday/privacy/",
-      "destination": "/gr-everyday/ko/privacy/",
+      "destination": "https://hth33-dev.pages.dev/gr-everyday/ko/privacy/",
       "permanent": true
     },
     {
       "source": "/gr-everyday/terms",
-      "destination": "/gr-everyday/ko/terms/",
+      "destination": "https://hth33-dev.pages.dev/gr-everyday/ko/terms/",
       "permanent": true
     },
     {
       "source": "/gr-everyday/terms/",
-      "destination": "/gr-everyday/ko/terms/",
+      "destination": "https://hth33-dev.pages.dev/gr-everyday/ko/terms/",
       "permanent": true
     },
     {
       "source": "/en/gr-everyday/",
-      "destination": "/gr-everyday/en/",
+      "destination": "https://hth33-dev.pages.dev/gr-everyday/en/",
       "permanent": true
     },
     {
       "source": "/en/gr-everyday",
-      "destination": "/gr-everyday/en/",
+      "destination": "https://hth33-dev.pages.dev/gr-everyday/en/",
       "permanent": true
     },
     {
       "source": "/en/gr-everyday/privacy/",
-      "destination": "/gr-everyday/en/privacy/",
+      "destination": "https://hth33-dev.pages.dev/gr-everyday/en/privacy/",
       "permanent": true
     },
     {
       "source": "/en/gr-everyday/privacy",
-      "destination": "/gr-everyday/en/privacy/",
+      "destination": "https://hth33-dev.pages.dev/gr-everyday/en/privacy/",
       "permanent": true
     },
     {
       "source": "/en/gr-everyday/terms/",
-      "destination": "/gr-everyday/en/terms/",
+      "destination": "https://hth33-dev.pages.dev/gr-everyday/en/terms/",
       "permanent": true
     },
     {
       "source": "/en/gr-everyday/terms",
-      "destination": "/gr-everyday/en/terms/",
+      "destination": "https://hth33-dev.pages.dev/gr-everyday/en/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/((?!\\.well-known/apple-app-site-association$).*)",
+      "destination": "https://hth33-dev.pages.dev/$1",
       "permanent": true
     }
   ]

@@ -7,8 +7,8 @@
 
 - 개인 프로젝트를 소개하는 포트폴리오 사이트이며, **Astro 정적 사이트**로 만듭니다.
 - 저장소: `taehee33/portfolio` (GitHub 계정 `taehee33`)
-- 배포: **Vercel (Hobby 플랜)**, https://hth33-dev.vercel.app → **Cloudflare Pages(https://hth33-dev.pages.dev)로 이전 중**(아래 "Cloudflare 이전").
-  - GitHub와 연동되어 있어 `main`에 push하면 배포됩니다. 이전 기간에는 Vercel과 Cloudflare가 함께 배포합니다.
+- 배포: **Cloudflare Pages, https://hth33-dev.pages.dev** (아래 "Cloudflare 이전"). 옛 주소 https://hth33-dev.vercel.app 은 리디렉트 전용.
+  - GitHub와 연동되어 있어 `main`에 push하면 배포됩니다. Vercel도 함께 배포되지만 AASA 말고는 전부 새 주소로 301만 보냅니다.
 - 커밋 작성자 메일: `hth33.dev@gmail.com`
 
 ## 목표
@@ -34,8 +34,9 @@
 - 이유: Vercel Hobby는 비상업용만 허용. 유료화 전에 옮김. GitHub Pages는 헤더·서버 리디렉션이 안 되고 상업적 사용이 애매해서 제외.
 - 새 주소: **`hth33-dev.pages.dev`** (무료 기본 주소, 개인 도메인은 쓰지 않음).
 - **병렬 운영:** 같은 저장소를 Vercel과 Cloudflare가 함께 배포합니다. GR 앱 업데이트가 퍼질 때까지 Vercel을 유지하고, 유료화 전에는 Vercel을 끕니다.
-- 설정 파일은 짝으로 함께 고칩니다: `vercel.json` ↔ `public/_redirects`·`public/_headers`. Cloudflare 빌드 Node 버전은 `.node-version`.
-- 이전 기간에는 `site.config.ts`의 `url`(canonical·sitemap·hreflang)을 Vercel 주소로 둡니다. 전환할 때 한 번에 바꿉니다.
+- 설정 파일: 실제 사이트는 `public/_redirects`·`public/_headers`. 옛 GR 경로 리디렉트를 바꾸면 `vercel.json`의 같은 규칙도 함께 고칩니다. Cloudflare 빌드 Node 버전은 `.node-version`.
+- `site.config.ts`의 `url`(canonical·sitemap·hreflang)은 2026-12-15 Vercel 리디렉트 전환과 함께 새 주소로 바꿨습니다(canonical이 리디렉트되는 주소를 가리키지 않게).
+- **Vercel 리디렉트 전용 (2026-12-15):** `vercel.json`은 모든 경로를 `https://hth33-dev.pages.dev/…`로 301. 예외는 `/.well-known/apple-app-site-association` 하나: Apple은 AASA를 받을 때 리디렉트를 따라가지 않아서, 옛 GR 앱(1.1 이하, `applinks:hth33-dev.vercel.app`만 있음)과 이미 퍼진 vercel 레시피 링크가 앱으로 열리려면 Vercel이 직접 내보내야 합니다. 레시피 데이터는 `#` 뒤라 리디렉트 때 브라우저가 그대로 가져갑니다. Vercel 프로젝트는 지우지 않습니다(지우면 `hth33-dev.vercel.app` 이름이 풀려 남이 가져갈 수 있음).
 
 **Vercel 주소를 쓰는 곳 (전환 때 고칠 것)**
 - GR 앱(`../GR`): `Sources/Shared/RecipeLink.swift`(링크 생성·**한 호스트만 인식**), `App/GRMac.entitlements`·`iOSApp/GRiOS.entitlements`(`applinks:`), App Store Connect 지원·처리방침 URL(ko/en/ja), 문서(`APPSTORE.md`, `PLAN-recipe.md`, `docs/app-privacy-label.md`, `docs/launch-progress.md`, `scripts/legal-pages.py`, 마이그레이션 주석)
@@ -49,9 +50,10 @@
 - [x] 1. Cloudflare용 파일 추가(`_redirects`, `_headers`, `.node-version`), `src/pages/404.astro`(없으면 Cloudflare가 없는 주소에 첫 화면을 200으로 보여 줌)
 - [x] 2. Cloudflare Pages 프로젝트 `hth33-dev`를 이 저장소에 연결(2026-12-15. 빌드 `npm run build`, 출력 `dist`, 환경 변수 `NODE_VERSION=26.15.0`, GitHub 앱 권한은 `portfolio` 저장소만)
 - [ ] 3. 새 주소 점검: 전체 페이지, 리디렉션, AASA `Content-Type`
-- [ ] 4. GR 앱: 두 호스트 모두 인식, 새 링크는 새 주소로, `applinks:`에 새 주소 추가(옛 주소 유지), App Store URL 변경
+- [x] 4. GR 앱: 두 호스트 모두 인식, 새 링크는 새 주소로, `applinks:`에 새 주소 추가(옛 주소 유지) (GR a8e1e66, 2026-12-15). App Store URL 변경은 사용자가 직접
 - [ ] 5. 전환: `site.config.ts` url, Service Dashboard, GitHub 홈페이지 링크, 블로그 등 → 검색 등록(구글·네이버)
-- [ ] 6. Vercel은 옛 주소 리디렉트 용도로만 남겼다가 유료화 전에 끄기
+- [x] 6a. Vercel을 리디렉트 전용으로(AASA만 직접) + `site.config.ts` url 전환 (2026-12-15)
+- [ ] 6b. 유료화 전에 Vercel 끄기: 끄는 대신 프로젝트는 남기는 쪽이 안전(위 이유). 끌 때는 옛 앱 사용자가 충분히 줄었는지 먼저 확인
 
 ## 작업 규칙
 
@@ -86,8 +88,8 @@
 - `src/content.config.ts` — projects 컬렉션 스키마
 - `src/site.config.ts` — 사이트 주소, 블로그, 후원 링크, 검색엔진 확인 코드
 - `public/.well-known/apple-app-site-association` — iOS Universal Link(앱과 연결됨, 함부로 바꾸지 않음)
-- `vercel.json` — AASA의 `Content-Type` 헤더와 옛 GR 경로(`/gr-everyday/privacy`, `/en/gr-everyday/...` 등)의 301 리디렉션
-- `public/_redirects`, `public/_headers` — 위와 같은 규칙의 Cloudflare Pages판(Vercel에서는 그냥 정적 파일로 무시됨)
+- `vercel.json` — 옛 Vercel 주소용: AASA의 `Content-Type` 헤더, 그 밖의 모든 경로를 새 주소로 301(옛 GR 경로는 바로 최종 주소로)
+- `public/_redirects`, `public/_headers` — Cloudflare Pages(실제 사이트)의 헤더·옛 GR 경로 301. 옛 GR 경로를 바꾸면 `vercel.json`도 함께 고칩니다
 - `.node-version` — Cloudflare 빌드용 Node 버전
 
 **URL을 바꾸면 안 되는 경로:** `/gr-everyday/` 아래 전부(`c/`, `r/`, 언어별 privacy·terms 포함), `vercel.json`의 리디렉션 원본 경로, `/.well-known/apple-app-site-association`.

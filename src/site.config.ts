@@ -1,7 +1,7 @@
 // 사이트 전역 설정: 배포 주소, 후원 링크, 검색엔진 소유권 확인 코드를 여기서 바꿔요.
 export const SITE = {
-  // Vercel 배포 후 받은 주소(또는 개인 도메인)로 바꿔 주세요.
-  url: 'https://hth33-dev.vercel.app',
+  // 배포 주소(Cloudflare Pages). 옛 Vercel 주소는 여기로 리디렉트만 해요(vercel.json).
+  url: 'https://hth33-dev.pages.dev',
   author: '태희',
   github: 'https://github.com/taehee33',
   blog: 'https://blog.naver.com/test_todo_1',
