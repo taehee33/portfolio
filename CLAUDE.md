@@ -53,7 +53,7 @@
 - [x] 4. GR 앱: 두 호스트 모두 인식, 새 링크는 새 주소로, `applinks:`에 새 주소 추가(옛 주소 유지) (GR a8e1e66, 2026-12-15). App Store Connect 지원·처리방침 URL도 pages.dev로 바꿔 GR 1.1.1로 심사 제출(2026-12-16). 호스트 목록은 GR `Sources/Shared/RecipeLinkHosts.swift`
 - [x] 5a. 전환: `site.config.ts` url, Service Dashboard, GitHub 홈페이지 링크 3개 (2026-12-16 확인)
 - [ ] 5b. 직접 확인: 네이버 블로그 글, 크롬·웨일 스토어 설명, Ko-fi의 옛 주소(리디렉트되니 급하지 않음)
-- [ ] 5c. 검색 등록(구글·네이버)을 새 주소로
+- [x] 5c. 검색 등록(구글·네이버)을 새 주소로 (2026-12-20). 구글 Search Console: URL 접두어 속성, HTML 태그 확인, `sitemap-index.xml`·`sitemap-0.xml` 제출. 색인 요청은 새 속성이라 "할당량 초과"로 막힘. 네이버 서치어드바이저: HTML 태그 확인, `sitemap-index.xml` 제출. 두 확인 코드는 `site.config.ts`에 있으며 지우면 확인이 풀림
 - [x] 6a. Vercel을 리디렉트 전용으로(AASA만 직접) + `site.config.ts` url 전환 (2026-12-15)
 - [ ] 6b. 유료화 전에 Vercel 끄기: 끄는 대신 프로젝트는 남기는 쪽이 안전(위 이유). 끌 때는 옛 앱 사용자가 충분히 줄었는지 먼저 확인
 
@@ -104,5 +104,5 @@
 - [x] `package.json`의 `engines.node`를 `>=22.23.4`로 맞춤
 - [x] Vercel 빌드 Node 버전이 22.23.4 이상인지 확인 (2026-12-15 배포 성공으로 확인)
 - [x] 영어판 누락: `src/content/projects/en/nuxbt-fork.md` (2026-12-15 작성)
-- [ ] Cloudflare 이전 마무리 (위 "Cloudflare 이전"의 5b·5c·6b)
-- [ ] 구글·네이버 검색 등록: 새 주소 https://hth33-dev.pages.dev 로(`site.config.ts`의 확인 코드)
+- [ ] Cloudflare 이전 마무리 (위 "Cloudflare 이전"의 5b·6b)
+- [x] 구글·네이버 검색 등록 (2026-12-20, 위 5c)
