@@ -14,6 +14,6 @@ export const SITE = {
   },
   verification: {
     google: 'hogr9JV35PrcvK69uA5V-FjG8Hb6JnEIQT7KAW00LrM', // Search Console HTML 태그의 content 값
-    naver: '', // 네이버 서치어드바이저 HTML 태그의 content 값
+    naver: '68d9f9166954927e27b14b1e2f1b98d0cdcd0c63', // 네이버 서치어드바이저 HTML 태그의 content 값
   },
 };
