@@ -43,6 +43,7 @@ h2 { font-size: 1.2rem; margin-top: 40px; }
 .btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
 .cover { width: 100%; border-radius: 12px; border: 1px solid var(--line); margin: 8px 0 16px; }
 .prose h2 { font-size: 1.1rem; }
+.prose img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
 .prose li { margin: 4px 0; }
 .support { margin-top: 40px; padding: 20px; border-radius: 12px; background: var(--chip); }
 .support h2 { margin-top: 0; }
